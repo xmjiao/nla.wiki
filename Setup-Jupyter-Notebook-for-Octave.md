@@ -1,5 +1,3 @@
-# Setup Jupyter Notebook for Octave
-
 In this class, we will use [Jupyter Notebooks](http://jupyter.org/) for the lecture notes and use [GNU Octave](http://octave.org) to demonstrate the algorithms within the Notebooks. One easy way to use the Notebooks is to render them directly in Github and then copy-and-paste the statements into MATLAB to run. However, it may be much more convenient if you set up Jupyter Notebook to work with Octave. The following instruction explains how to do it for Windows, Mac, and Linux.
 
 ## Set up Octave Kernel for Jupyter on Windows
